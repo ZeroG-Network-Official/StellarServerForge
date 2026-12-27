@@ -3,7 +3,7 @@
 StellarServerForge is a Java/Swing desktop app for setting up, launching, and maintaining modded
 Minecraft servers (Forge, NeoForge, Fabric, Quilt, Vanilla). It replaces
 [`Universalator`](../../batfile/UNIVERSALATOR_SPEC.md), a legacy Windows batch-script tool, with a
-proper cross-platform GUI built by [ZeroG Network](https://github.com/ZeroG-Network-PTY-LTD).
+proper cross-platform GUI built by [ZeroG Network](https://github.com/ZeroG-Network-Official).
 
 This wiki is versioned in-repo at `docs/wiki/` so it stays in sync with the code it documents.
 
@@ -23,6 +23,6 @@ This wiki is versioned in-repo at `docs/wiki/` so it stays in sync with the code
 
 ## Quick links
 
-- Repo: https://github.com/ZeroG-Network-PTY-LTD/StellarServerForge
+- Repo: https://github.com/ZeroG-Network-Official/StellarServerForge
 - Legacy tool spec (what this app replaces): [`batfile/UNIVERSALATOR_SPEC.md`](../../batfile/UNIVERSALATOR_SPEC.md)
 - CurseForge proxy: [`proxy-php/README.md`](../../proxy-php/README.md)

@@ -43,7 +43,7 @@ with nothing added there just gets the generic "Automated build from commit ..."
 
 ### The push trigger is unreliable — always confirm with a manual dispatch
 
-The `on: push` trigger on this repo (and others in the `ZeroG-Network-PTY-LTD` org, e.g.
+The `on: push` trigger on this repo (and others in the `ZeroG-Network-Official` org, e.g.
 NeoEssentials) intermittently doesn't fire at all — commits land on `main` normally, but no
 `github-actions` check suite or run gets created for them, with no error surfaced anywhere. Org
 and repo Actions permissions, branch protection, rulesets, token scopes, and SSO enforcement have

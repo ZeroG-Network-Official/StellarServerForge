@@ -41,5 +41,5 @@ particular is a baseline mitigation, not something a user should be able to acci
 ## Default ZeroG catalog URL
 
 ```
-https://raw.githubusercontent.com/ZeroG-Network-PTY-LTD/StellarServerForge/main/zerog-mods-catalog.json
+https://raw.githubusercontent.com/ZeroG-Network-Official/StellarServerForge/main/zerog-mods-catalog.json
 ```

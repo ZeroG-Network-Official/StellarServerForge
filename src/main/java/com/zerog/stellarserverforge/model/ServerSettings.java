@@ -32,6 +32,10 @@ public class ServerSettings {
     /** The ZeroG Network org's own catalog, so the ZeroG Mods screen works with zero setup. A fork
      * pointing at a different org's catalog can change this in the ZeroG Mods screen. */
     public static final String DEFAULT_ZEROG_CATALOG_URL =
+            "https://raw.githubusercontent.com/ZeroG-Network-Official/StellarServerForge/main/zerog-mods-catalog.json";
+
+    /** The default before the GitHub org was renamed; still present in older settings.json files. */
+    private static final String LEGACY_ZEROG_CATALOG_URL =
             "https://raw.githubusercontent.com/ZeroG-Network-PTY-LTD/StellarServerForge/main/zerog-mods-catalog.json";
 
     private JavaOverrideMode javaOverrideMode = JavaOverrideMode.AUTOMATIC;
@@ -153,8 +157,10 @@ public class ServerSettings {
         return zeroGCatalogUrl;
     }
 
+    /** Also runs when settings.json is loaded, so a saved pre-rename default moves to the current one. */
     public void setZeroGCatalogUrl(String zeroGCatalogUrl) {
-        this.zeroGCatalogUrl = zeroGCatalogUrl;
+        this.zeroGCatalogUrl = LEGACY_ZEROG_CATALOG_URL.equals(zeroGCatalogUrl)
+                ? DEFAULT_ZEROG_CATALOG_URL : zeroGCatalogUrl;
     }
 
     /** Base URL of the CurseForge proxy to use — blank means use the built-in default. */

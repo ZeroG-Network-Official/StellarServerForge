@@ -1,4 +1,4 @@
-repo: ZeroG-Network-PTY-LTD/StellarServerForge
+repo: ZeroG-Network-Official/StellarServerForge
 branch: main
 
 ## Last sync

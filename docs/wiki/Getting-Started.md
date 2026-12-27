@@ -9,7 +9,7 @@
 **Option 2 — build from source:**
 
 ```bash
-git clone https://github.com/ZeroG-Network-PTY-LTD/StellarServerForge.git
+git clone https://github.com/ZeroG-Network-Official/StellarServerForge.git
 cd StellarServerForge
 ./gradlew shadowJar
 ```

@@ -6,6 +6,10 @@ also used as the GitHub Release notes for each CI build — see `docs/wiki/Build
 
 ## Unreleased
 
+- Updated all links to the renamed GitHub organization, `ZeroG-Network-Official`. Saved settings
+  that still use the old default mods catalog URL switch to the new one automatically; custom
+  catalog URLs are left alone.
+
 ## 2026-09-05
 
 - Added a "Restart server" button next to Stop: gracefully stops the running server, then

@@ -190,7 +190,7 @@ public class DashboardPanel extends JPanel {
     }
 
     private JComponent buildLinkBar() {
-        String repo = "https://github.com/ZeroG-Network-PTY-LTD/StellarServerForge";
+        String repo = "https://github.com/ZeroG-Network-Official/StellarServerForge";
 
         JPanel bar = new JPanel(new BorderLayout());
         bar.setOpaque(false);

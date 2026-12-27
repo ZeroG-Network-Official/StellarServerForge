@@ -3,7 +3,7 @@
 A native Java/Swing desktop app for setting up, launching, and maintaining modded Minecraft
 servers — Forge, NeoForge, Fabric, Quilt, and Vanilla. It's a from-scratch reimplementation of a
 legacy Windows batch-script tool ([`Universalator`](batfile/UNIVERSALATOR_SPEC.md)) as a proper
-cross-platform desktop app, built by [ZeroG Network](https://github.com/ZeroG-Network-PTY-LTD).
+cross-platform desktop app, built by [ZeroG Network](https://github.com/ZeroG-Network-Official).
 
 No terminal menus, no manually editing JVM flags, no hunting down the right Java version by hand —
 StellarServerForge handles version resolution, Java provisioning, port/UPnP setup, mod scanning,
@@ -46,7 +46,7 @@ is the quick-start.
 ## Getting started
 
 ```bash
-git clone https://github.com/ZeroG-Network-PTY-LTD/StellarServerForge.git
+git clone https://github.com/ZeroG-Network-Official/StellarServerForge.git
 cd StellarServerForge
 ./gradlew shadowJar
 java -jar build/libs/StellarServerForge-<version>-all.jar
